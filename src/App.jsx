@@ -9,6 +9,7 @@ const demo = [
 ];
 
 export default function App(){
+  return <h1 style={{color:"lime",background:"black",padding:"40px"}}>STREETRAP FUN BASE IS WORKING!</h1>;
   const [session,setSession]=useState(null), [tracks,setTracks]=useState(demo), [tab,setTab]=useState('Discover');
   const [playing,setPlaying]=useState(null), [query,setQuery]=useState(''), [email,setEmail]=useState(''), [password,setPassword]=useState('');
   const [authOpen,setAuthOpen]=useState(false), [uploadOpen,setUploadOpen]=useState(false), [busy,setBusy]=useState(false), [notice,setNotice]=useState('');
